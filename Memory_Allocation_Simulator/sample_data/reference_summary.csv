@@ -1,0 +1,7 @@
+allocation_mode,algorithm,allocated_processes,total_processes,allocated_process_memory,remaining_memory,internal_fragmentation,external_fragmentation_percent,memory_utilization_percent,candidate_inspections
+Dynamic Partitioning,First Fit,3,4,741,959,0,68.7174,43.5882,14
+Dynamic Partitioning,Best Fit,4,4,1167,533,0,67.3546,68.6471,20
+Dynamic Partitioning,Worst Fit,3,4,741,959,0,68.7174,43.5882,20
+Fixed Partitioning,First Fit,3,4,741,400,559,0.0,43.5882,10
+Fixed Partitioning,Best Fit,4,4,1167,100,433,0.0,68.6471,14
+Fixed Partitioning,Worst Fit,3,4,741,300,659,0.0,43.5882,14

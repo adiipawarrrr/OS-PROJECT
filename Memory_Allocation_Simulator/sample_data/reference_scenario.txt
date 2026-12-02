@@ -1,0 +1,8 @@
+Reference scenario from the supplied Operating Systems Capstone Projects document
+
+Memory blocks: 100, 500, 200, 300, 600
+Process sizes: 212, 417, 112, 426
+
+Recommended first run:
+- Allocation model: Dynamic Partitioning
+- Compare: First Fit, Best Fit, Worst Fit

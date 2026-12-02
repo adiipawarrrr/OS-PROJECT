@@ -1,0 +1,13 @@
+algorithm,process_id,process_size,status,selected_block,start_address,selected_hole_size,residual_hole_size,internal_fragmentation,reason
+First Fit,P1,212,Allocated,2,100,500,288,0,Allocated from a split-able free hole.
+First Fit,P2,417,Allocated,5,1100,600,183,0,Allocated from a split-able free hole.
+First Fit,P3,112,Allocated,2,312,288,176,0,Allocated from a split-able free hole.
+First Fit,P4,426,Not allocated,,,,,0,"External fragmentation: total free memory is sufficient, but no single free hole is large enough."
+Best Fit,P1,212,Allocated,4,800,300,88,0,Allocated from a split-able free hole.
+Best Fit,P2,417,Allocated,2,100,500,83,0,Allocated from a split-able free hole.
+Best Fit,P3,112,Allocated,3,600,200,88,0,Allocated from a split-able free hole.
+Best Fit,P4,426,Allocated,5,1100,600,174,0,Allocated from a split-able free hole.
+Worst Fit,P1,212,Allocated,5,1100,600,388,0,Allocated from a split-able free hole.
+Worst Fit,P2,417,Allocated,2,100,500,83,0,Allocated from a split-able free hole.
+Worst Fit,P3,112,Allocated,5,1312,388,276,0,Allocated from a split-able free hole.
+Worst Fit,P4,426,Not allocated,,,,,0,"External fragmentation: total free memory is sufficient, but no single free hole is large enough."
